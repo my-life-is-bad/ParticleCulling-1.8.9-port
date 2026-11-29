@@ -20,7 +20,7 @@ import net.minecraftforge.fml.common.event.FMLLoadCompleteEvent;
 import net.minecraftforge.fml.common.event.FMLConstructionEvent;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 
-@Mod(modid = ParticleCulling.MODID, name = "Particle Culling", version = "v1.4.3.1", clientSideOnly = true, dependencies = "required-after:configurationsbackport@[1.1,)")
+@Mod(modid = ParticleCulling.MODID, name = "Particle Culling", version = "v1.4.3.2", clientSideOnly = true, dependencies = "required-after:configurationsbackport@[1.1,)")
 public class ParticleCulling {
 	public static final String MODID = "particleculling";
 	public static final Logger LOGGER = LogManager.getLogger(MODID);
